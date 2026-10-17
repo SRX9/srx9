@@ -6,6 +6,7 @@ const raj = () => ({
     active: {
       "AyeWatch.ai": "AI Internet Monitor (Semantic Monitoring of topics, pages or anything else)",
       "UsageAtlas.com": "Track all your AI coding usage and limits. One picture.",
+      "Mayavoo.com": "Browser Games on-demand create & play platform"
     },
     got_acquired: {
       "AyeCreate.ai":
