@@ -1,10 +1,10 @@
 ~~~js
 const raj = () => ({
   portfolio: "rajsavaliya.com",
-  current: "Software Engineering @Deel",
   projects: {
     active: {
       "AyeWatch.ai": "AI Internet Monitor (Semantic Monitoring of topics, pages or anything else)",
+      "Codesseus.com": "AI General Workspace Harness"
       "UsageAtlas.com": "Track all your AI coding usage and limits. One picture.",
       "Mayavoo.com": "Browser Games on-demand create & play platform"
     },
