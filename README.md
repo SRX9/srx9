@@ -20,54 +20,54 @@
 
 ## Start Here
 
-- 🧠 **[Codesseus](https://codesseus.com)** - AI general workspace harness.
-- 🔭 **[AyeWatch AI](https://ayewatch.ai)** -  AI internet information monitoring harness that watches topics, web pages and social media and tells you when they change.
-- 📊 **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view. Open source.
-- 🧩 **[AyeTab](https://ayetab.com)** - 164 everyday tools in your Chrome new tab, side panel and web app. Free, offline and no sign-up.
-- 🔔 **[AyePing](https://ayeping.com)** - Anything can ping you. Your own link for push notifications from servers, CI/CD, cron jobs, webhooks and AI agents.
-- 🔎 **[seogeoaeo.ai](https://seogeoaeo.ai)** - SEO, AEO and GEO readiness checks for websites, from the browser, REST or MCP.
-- 🎮 **[Mayavoo](https://mayavoo.com)** - A home for browser games made by independent creators.
-- 📰 **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI discourse. All the takes that fit, we print.
+- <img src="https://www.google.com/s2/favicons?domain=codesseus.com&amp;sz=64" width="16" height="16" alt=""> **[Codesseus](https://codesseus.com)** - AI general workspace harness.
+- <img src="https://www.google.com/s2/favicons?domain=ayewatch.ai&amp;sz=64" width="16" height="16" alt=""> **[AyeWatch AI](https://ayewatch.ai)** -  AI internet information monitoring harness that watches topics, web pages and social media and tells you when they change.
+- <img src="https://www.google.com/s2/favicons?domain=usageatlas.com&amp;sz=64" width="16" height="16" alt=""> **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view. Open source.
+- <img src="https://www.google.com/s2/favicons?domain=ayetab.com&amp;sz=64" width="16" height="16" alt=""> **[AyeTab](https://ayetab.com)** - 164 everyday tools in your Chrome new tab, side panel and web app. Free, offline and no sign-up.
+- <img src="https://www.google.com/s2/favicons?domain=ayeping.com&amp;sz=64" width="16" height="16" alt=""> **[AyePing](https://ayeping.com)** - Anything can ping you. Your own link for push notifications from servers, CI/CD, cron jobs, webhooks and AI agents.
+- <img src="https://www.google.com/s2/favicons?domain=seogeoaeo.ai&amp;sz=64" width="16" height="16" alt=""> **[seogeoaeo.ai](https://seogeoaeo.ai)** - SEO, AEO and GEO readiness checks for websites, from the browser, REST or MCP.
+- <img src="https://www.google.com/s2/favicons?domain=mayavoo.com&amp;sz=64" width="16" height="16" alt=""> **[Mayavoo](https://mayavoo.com)** - A home for browser games made by independent creators.
+- <img src="https://www.google.com/s2/favicons?domain=techtwitter.io&amp;sz=64" width="16" height="16" alt=""> **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI discourse. All the takes that fit, we print.
 
 ## Current Projects
 
 ### AI Products
 
-- 🔭 **[AyeWatch AI](https://ayewatch.ai)** - AI internet monitor for topics, pages and anything else you want to keep an eye on.
-- 🔎 **[seogeoaeo.ai](https://seogeoaeo.ai)** - Make your website SEO, AEO and GEO ready. Check it, fix it, check it again.
-- 🧠 **[Codesseus](https://codesseus.com)** - AI general workspace harness.
-- 📊 **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view.
+- <img src="https://www.google.com/s2/favicons?domain=ayewatch.ai&amp;sz=64" width="16" height="16" alt=""> **[AyeWatch AI](https://ayewatch.ai)** - AI internet monitor for topics, pages and anything else you want to keep an eye on.
+- <img src="https://www.google.com/s2/favicons?domain=seogeoaeo.ai&amp;sz=64" width="16" height="16" alt=""> **[seogeoaeo.ai](https://seogeoaeo.ai)** - Make your website SEO, AEO and GEO ready. Check it, fix it, check it again.
+- <img src="https://www.google.com/s2/favicons?domain=codesseus.com&amp;sz=64" width="16" height="16" alt=""> **[Codesseus](https://codesseus.com)** - AI general workspace harness.
+- <img src="https://www.google.com/s2/favicons?domain=usageatlas.com&amp;sz=64" width="16" height="16" alt=""> **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view.
 
 ### Developer Tools & Open Source
 
-- 📊 **[UsageAtlas](https://github.com/SRX9/UsageAtlas)** - Free, open-source desktop app for AI coding usage: token history, cost estimates, credits and limits across Claude Code, Codex, Cursor, OpenCode and more.
-- 🧩 **[AyeTab](https://ayetab.com)** - Developer and everyday tools, one new tab. Built with Next.js, Astro and TypeScript.
-- 🔔 **[AyePing](https://ayeping.com)** - Push notification webhook link for anything that can send a web request. Ping your phone from scripts, CI, cron jobs, webhooks or AI agents.
-- 🔌 **[seogeoaeo-mcp](https://github.com/SRX9/seogeoaeo-mcp)** - MCP server for running seogeoaeo.ai checks from coding agents.
-- 🔌 **[ayewatch-mcp](https://github.com/SRX9/ayewatch-mcp)** - MCP server for AyeWatch AI.
-- 💬 **[Subtitles IRL](https://github.com/SRX9/substitle-irl-groq)** - Real-time subtitles for real-world conversations, powered by Whisper and Llama on Groq.
-- 🎨 **[VS Code Theme Portfolio](https://rajsavaliya.com)** - VS Code themed developer portfolio.
-- 📦 **[github-wrapped](https://github.com/SRX9/github-wrapped)** - Your GitHub year-end stats, wrapped in a nice package.
-- 🧱 **[Ninetails Stack](https://github.com/SRX9/ninetails-stack)** - MicroSaaS starter kit to launch a side project with auth, payments, database and emails.
+- <img src="https://www.google.com/s2/favicons?domain=usageatlas.com&amp;sz=64" width="16" height="16" alt=""> **[UsageAtlas](https://github.com/SRX9/UsageAtlas)** - Free, open-source desktop app for AI coding usage: token history, cost estimates, credits and limits across Claude Code, Codex, Cursor, OpenCode and more.
+- <img src="https://www.google.com/s2/favicons?domain=ayetab.com&amp;sz=64" width="16" height="16" alt=""> **[AyeTab](https://ayetab.com)** - Developer and everyday tools, one new tab. Built with Next.js, Astro and TypeScript.
+- <img src="https://www.google.com/s2/favicons?domain=ayeping.com&amp;sz=64" width="16" height="16" alt=""> **[AyePing](https://ayeping.com)** - Push notification webhook link for anything that can send a web request. Ping your phone from scripts, CI, cron jobs, webhooks or AI agents.
+- <img src="https://www.google.com/s2/favicons?domain=seogeoaeo.ai&amp;sz=64" width="16" height="16" alt=""> **[seogeoaeo-mcp](https://github.com/SRX9/seogeoaeo-mcp)** - MCP server for running seogeoaeo.ai checks from coding agents.
+- <img src="https://www.google.com/s2/favicons?domain=ayewatch.ai&amp;sz=64" width="16" height="16" alt=""> **[ayewatch-mcp](https://github.com/SRX9/ayewatch-mcp)** - MCP server for AyeWatch AI.
+- <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="16" height="16" alt=""> **[Subtitles IRL](https://github.com/SRX9/substitle-irl-groq)** - Real-time subtitles for real-world conversations, powered by Whisper and Llama on Groq.
+- <img src="https://www.google.com/s2/favicons?domain=rajsavaliya.com&amp;sz=64" width="16" height="16" alt=""> **[VS Code Theme Portfolio](https://rajsavaliya.com)** - VS Code themed developer portfolio.
+- <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="16" height="16" alt=""> **[github-wrapped](https://github.com/SRX9/github-wrapped)** - Your GitHub year-end stats, wrapped in a nice package.
+- <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="16" height="16" alt=""> **[Ninetails Stack](https://github.com/SRX9/ninetails-stack)** - MicroSaaS starter kit to launch a side project with auth, payments, database and emails.
 
 ### Media & Fun
 
-- 📰 **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI: front page, timeline, markets, launches, leaderboards and games.
-- 🎮 **[Mayavoo](https://mayavoo.com)** - Browser games platform where independent creators publish web games that play free in the browser.
-- 💬 **[ClaudeGPT Si](https://claudegpt.si)** - Free AI chat with the best free models in one clean app.
+- <img src="https://www.google.com/s2/favicons?domain=techtwitter.io&amp;sz=64" width="16" height="16" alt=""> **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI: front page, timeline, markets, launches, leaderboards and games.
+- <img src="https://www.google.com/s2/favicons?domain=mayavoo.com&amp;sz=64" width="16" height="16" alt=""> **[Mayavoo](https://mayavoo.com)** - Browser games platform where independent creators publish web games that play free in the browser.
+- <img src="https://www.google.com/s2/favicons?domain=claudegpt.si&amp;sz=64" width="16" height="16" alt=""> **[ClaudeGPT Si](https://claudegpt.si)** - Free AI chat with the best free models in one clean app.
 
 ## 💰 Projects that Got Acquired & Earlier Products
 
-- 🎨 **[AyeCreate AI](https://ayecreate.ai)** - AI content creation studio and a minimalist alternative to Midjourney.
-- 📝 **[AyeHigh](https://ayehigh.com)** - Friendly generative AI tools for resumes and content.
-- 🍵 **[ChaiTea Chat](https://github.com/SRX9/ChaiTea-Chat)** - Fast, minimalist all-in-one AI chat app.
+- <img src="https://www.google.com/s2/favicons?domain=ayecreate.ai&amp;sz=64" width="16" height="16" alt=""> **[AyeCreate AI](https://ayecreate.ai)** - AI content creation studio and a minimalist alternative to Midjourney.
+- <img src="https://www.google.com/s2/favicons?domain=ayehigh.com&amp;sz=64" width="16" height="16" alt=""> **[AyeHigh](https://ayehigh.com)** - Friendly generative AI tools for resumes and content.
+- <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="16" height="16" alt=""> **[ChaiTea Chat](https://github.com/SRX9/ChaiTea-Chat)** - Fast, minimalist all-in-one AI chat app.
 
 ## Archived
 
 - 🎲 **Ayereal** - Credits and options based prediction market on politics, sports, crypto and culture.
-- 📜 **[Logtile](https://github.com/SRX9/logtile)** - AI changelog generator that turns pull requests and commits into readable release notes.
-- 🔍 **[AyeSoul](https://ayesoul.com)** - A single gateway to a unified AI assistant for search, answers and tasks.
-- 🧪 **[Spineless API](https://github.com/SRX9/spineless-api)** - Generate realistic mock APIs in seconds so frontend work never waits on the backend.
+- <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="16" height="16" alt=""> **[Logtile](https://github.com/SRX9/logtile)** - AI changelog generator that turns pull requests and commits into readable release notes.
+- <img src="https://www.google.com/s2/favicons?domain=ayesoul.com&amp;sz=64" width="16" height="16" alt=""> **[AyeSoul](https://ayesoul.com)** - A single gateway to a unified AI assistant for search, answers and tasks.
+- <img src="https://www.google.com/s2/favicons?domain=spineless-api.vercel.app&amp;sz=64" width="16" height="16" alt=""> **[Spineless API](https://github.com/SRX9/spineless-api)** - Generate realistic mock APIs in seconds so frontend work never waits on the backend.
 
 ## GitHub Activity
 
