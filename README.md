@@ -46,7 +46,7 @@
 - 🔌 **[seogeoaeo-mcp](https://github.com/SRX9/seogeoaeo-mcp)** - MCP server for running seogeoaeo.ai checks from coding agents.
 - 🔌 **[ayewatch-mcp](https://github.com/SRX9/ayewatch-mcp)** - MCP server for AyeWatch AI.
 - 💬 **[Subtitles IRL](https://github.com/SRX9/substitle-irl-groq)** - Real-time subtitles for real-world conversations, powered by Whisper and Llama on Groq.
-- 🎨 **[VS Code Theme Portfolio](https://github.com/SRX-OSS/VS-Code-Theme-Portfolio)** - VS Code themed developer portfolio.
+- 🎨 **[VS Code Theme Portfolio](https://rajsavaliya.com)** - VS Code themed developer portfolio.
 - 📦 **[github-wrapped](https://github.com/SRX9/github-wrapped)** - Your GitHub year-end stats, wrapped in a nice package.
 - 🧱 **[Ninetails Stack](https://github.com/SRX9/ninetails-stack)** - MicroSaaS starter kit to launch a side project with auth, payments, database and emails.
 
