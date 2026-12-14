@@ -36,6 +36,7 @@
 - 🔭 **[AyeWatch AI](https://ayewatch.ai)** - AI internet monitor for topics, pages and anything else you want to keep an eye on.
 - 🔎 **[seogeoaeo.ai](https://seogeoaeo.ai)** - Make your website SEO, AEO and GEO ready. Check it, fix it, check it again.
 - 🧠 **[Codesseus](https://codesseus.com)** - AI general workspace harness.
+- 📊 **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view.
 
 ### Developer Tools & Open Source
 
