@@ -36,7 +36,6 @@
 - 🔭 **[AyeWatch AI](https://ayewatch.ai)** - AI internet monitor for topics, pages and anything else you want to keep an eye on.
 - 🔎 **[seogeoaeo.ai](https://seogeoaeo.ai)** - Make your website SEO, AEO and GEO ready. Check it, fix it, check it again.
 - 🧠 **[Codesseus](https://codesseus.com)** - AI general workspace harness.
-- 🎮 **[Mayavoo](https://mayavoo.com)** - Browser games platform where independent creators publish web games that play free in the browser.
 
 ### Developer Tools & Open Source
 
@@ -53,13 +52,14 @@
 ### Media & Fun
 
 - 📰 **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI: front page, timeline, markets, launches, leaderboards and games.
+- 🎮 **[Mayavoo](https://mayavoo.com)** - Browser games platform where independent creators publish web games that play free in the browser.
+- 💬 **[ClaudeGPT Si](https://claudegpt.si)** - Free AI chat with the best free models in one clean app.
 
 ## 💰 Projects that Got Acquired & Earlier Products
 
 - 🎨 **[AyeCreate AI](https://ayecreate.ai)** - AI content creation studio and a minimalist alternative to Midjourney.
 - 📝 **[AyeHigh](https://ayehigh.com)** - Friendly generative AI tools for resumes and content.
 - 🍵 **[ChaiTea Chat](https://github.com/SRX9/ChaiTea-Chat)** - Fast, minimalist all-in-one AI chat app.
-- 💬 **[ClaudeGPT Si](https://claudegpt.si)** - Free AI chat with the best free models in one clean app.
 
 ## Archived
 
