@@ -21,7 +21,7 @@
 ## Start Here
 
 - 🧠 **[Codesseus](https://codesseus.com)** - AI general workspace harness.
-- 🔭 **[AyeWatch AI](https://ayewatch.ai)** - A SOTA AI internet monitor that watches topics and pages and tells you when they change.
+- 🔭 **[AyeWatch AI](https://ayewatch.ai)** -  AI internet information monitoring harness that watches topics, web pages and social media and tells you when they change.
 - 📊 **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view. Open source.
 - 🧩 **[AyeTab](https://ayetab.com)** - 164 everyday tools in your Chrome new tab, side panel and web app. Free, offline and no sign-up.
 - 🔔 **[AyePing](https://ayeping.com)** - Anything can ping you. Your own link for push notifications from servers, CI/CD, cron jobs, webhooks and AI agents.
