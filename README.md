@@ -2,13 +2,18 @@
 
 📍 **Earth** | **builder** | ⚡ **Product Engineer at Deel**
 
+![Rust](https://img.shields.io/badge/-Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Assembly](https://img.shields.io/badge/-Assembly-654FF0?style=flat-square&logo=assemblyscript&logoColor=white)
 ![SQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/-AI_Agents-121212?style=flat-square&logo=openai&logoColor=white)
 ![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Grok](https://img.shields.io/badge/-Grok-000000?style=flat-square&logo=grok&logoColor=white)
 
 ## Start Here
 
@@ -16,8 +21,10 @@
 - 🔭 **[AyeWatch AI](https://ayewatch.ai)** - A SOTA AI internet monitor that watches topics and pages and tells you when they change.
 - 📊 **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view. Open source.
 - 🧩 **[AyeTab](https://ayetab.com)** - 164 everyday tools in your Chrome new tab, side panel and web app. Free, offline and no sign-up.
+- 🔔 **[AyePing](https://ayeping.com)** - Anything can ping you. Your own link for push notifications from servers, CI/CD, cron jobs, webhooks and AI agents.
 - 🔎 **[seogeoaeo.ai](https://seogeoaeo.ai)** - SEO, AEO and GEO readiness checks for websites, from the browser, REST or MCP.
 - 🎮 **[Mayavoo](https://mayavoo.com)** - A home for browser games made by independent creators.
+- 📰 **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI discourse. All the takes that fit, we print.
 
 ## Current Projects
 
@@ -32,6 +39,7 @@
 
 - 📊 **[UsageAtlas](https://github.com/SRX9/UsageAtlas)** - Free, open-source desktop app for AI coding usage: token history, cost estimates, credits and limits across Claude Code, Codex, Cursor, OpenCode and more.
 - 🧩 **[AyeTab](https://ayetab.com)** - Developer and everyday tools, one new tab. Built with Next.js, Astro and TypeScript.
+- 🔔 **[AyePing](https://ayeping.com)** - Push notification webhook link for anything that can send a web request. Ping your phone from scripts, CI, cron jobs, webhooks or AI agents.
 - 🔌 **[seogeoaeo-mcp](https://github.com/SRX9/seogeoaeo-mcp)** - MCP server for running seogeoaeo.ai checks from coding agents.
 - 🔌 **[ayewatch-mcp](https://github.com/SRX9/ayewatch-mcp)** - MCP server for AyeWatch AI.
 - 💬 **[Subtitles IRL](https://github.com/SRX9/substitle-irl-groq)** - Real-time subtitles for real-world conversations, powered by Whisper and Llama on Groq.
@@ -39,7 +47,11 @@
 - 📦 **[github-wrapped](https://github.com/SRX9/github-wrapped)** - Your GitHub year-end stats, wrapped in a nice package.
 - 🧱 **[Ninetails Stack](https://github.com/SRX9/ninetails-stack)** - MicroSaaS starter kit to launch a side project with auth, payments, database and emails.
 
-## Projects that Got Acquired & Earlier Products
+### Media & Fun
+
+- 📰 **[TechTwitter IO](https://techtwitter.io)** - A satirical daily newspaper for tech Twitter and AI: front page, timeline, markets, launches, leaderboards and games.
+
+## 💰 Projects that Got Acquired & Earlier Products
 
 - 🎨 **[AyeCreate AI](https://ayecreate.ai)** - AI content creation studio and a minimalist alternative to Midjourney.
 - 📝 **[AyeHigh](https://ayehigh.com)** - Friendly generative AI tools for resumes and content.
