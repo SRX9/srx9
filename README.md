@@ -20,7 +20,7 @@
 
 ## Start Here
 
-- <img src="https://www.google.com/s2/favicons?domain=codesseus.com&amp;sz=64" width="16" height="16" align="absmiddle" alt=""> **[Codesseus](https://codesseus.com)** - AI general workspace harness.
+<!--- - <img src="https://www.google.com/s2/favicons?domain=codesseus.com&amp;sz=64" width="16" height="16" align="absmiddle" alt=""> **[Codesseus](https://codesseus.com)** - AI general workspace harness. -->
 - <img src="https://www.google.com/s2/favicons?domain=ayewatch.ai&amp;sz=64" width="16" height="16" align="absmiddle" alt=""> **[AyeWatch AI](https://ayewatch.ai)** -  AI internet information monitoring harness that watches topics, web pages and social media and tells you when they change.
 - <img src="https://www.google.com/s2/favicons?domain=usageatlas.com&amp;sz=64" width="16" height="16" align="absmiddle" alt=""> **[UsageAtlas](https://usageatlas.com)** - Track your AI coding usage, cost and limits across 14 providers in one view. Open source.
 - <img src="https://www.google.com/s2/favicons?domain=ayetab.com&amp;sz=64" width="16" height="16" align="absmiddle" alt=""> **[AyeTab](https://ayetab.com)** - 164 everyday tools in your Chrome new tab, side panel and web app. Free, offline and no sign-up.
